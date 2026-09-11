@@ -63,7 +63,7 @@ const AccessLogsTable: React.FC<AccessLogsTableProps> = ({
   const renderProtocolTag = (path: string) => {
     if (!path) return '-';
     if (path.includes('/v1/messages')) return <Tag color="purple">Anthropic</Tag>;
-    if (path.includes('/v1/responses')) return <Tag color="cyan">Responses</Tag>;
+    if (path.includes('/v1/response')) return <Tag color="cyan">Responses</Tag>;
     return <Tag color="blue">OpenAI</Tag>;
   };
 
